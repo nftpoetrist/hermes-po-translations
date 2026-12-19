@@ -1,0 +1,21 @@
+name: po-translations
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+description: Progress, search and msgfmt-style checks for gettext translation files (.po), offline and read-only
+author: nftpoetrist
+license: MIT
+homepage: https://github.com/nftpoetrist/hermes-po-translations
+tags: [gettext, po, translation, localization, i18n, offline]
+requires_hermes: ">=0.23.4"
+provides_tools:
+  - po_status
+  - po_search
+  - po_check
+config_schema:
+  paths:
+    type: list
+    default: []
+    description: >-
+      Folders to look for .po and .pot files in (subfolders included), or single files. Hidden folders,
+      node_modules, venv, site-packages and symbolic links are skipped.

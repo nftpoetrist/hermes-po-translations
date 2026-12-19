@@ -1,0 +1,8 @@
+[project]
+name = "hermes-po-translations"
+version = "0.1.0"
+description = "Hermes Agent plugin: progress, search and checks for gettext .po files"
+requires-python = ">=3.11"
+license = "MIT"
+# Standard library only.
+dependencies = []
